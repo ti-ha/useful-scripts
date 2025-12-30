@@ -4,7 +4,7 @@ import subprocess
 from pprint import pprint
 
 
-filename = "C:\\Users\\Conk\\Downloads\\workshop_items (1).csv"
+filename = "<Filename>"
 
 with open(filename, 'r') as f:
     items = []
