@@ -1,0 +1,1 @@
+## This script uses steamctl to mass unsubscribe you from workshops for any given title. Mainly for my own use.
